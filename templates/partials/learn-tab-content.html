@@ -1,0 +1,63 @@
+<!-- Learn Controls -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+    <div class="grid md:grid-cols-3 gap-4 mb-4">
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">Mẫu văn bản:</label>
+            <select id="learn-sample-select" class="w-full p-2 border border-gray-300 rounded-md">
+                <option value="truyen_ngan">Truyện ngắn</option>
+                <option value="tin_tuc">Tin tức</option>
+                <option value="tho">Thơ</option>
+            </select>
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-2">
+                Order: <span id="learn-order-value" class="font-bold text-blue-600">2</span>
+            </label>
+            <input type="range" id="learn-order-slider" min="1" max="4" value="2" class="w-full">
+        </div>
+        <div class="flex items-end">
+            <button id="load-training-btn"
+                class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg">
+                📖 Xem quá trình Training
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Training Steps Visualization -->
+<div id="training-section" class="hidden mb-6">
+    <div class="bg-white rounded-lg shadow-md p-6">
+        <h2 class="text-xl font-semibold mb-4">📊 Quá trình Training</h2>
+        <div id="training-steps-container"></div>
+    </div>
+</div>
+
+<!-- Generation Steps -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-xl font-semibold">🎯 Quá trình Generation (Step-by-step)</h2>
+        <button id="generate-steps-btn" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg">
+            ▶️ Chạy từng bước
+        </button>
+    </div>
+    <div id="generation-steps-container">
+        <p class="text-gray-500 italic">Nhấn "Chạy từng bước" để xem quá trình sinh văn bản</p>
+    </div>
+</div>
+
+<!-- Transition Matrix -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-xl font-semibold">Ma trận Transition</h2>
+        <button id="load-matrix-btn" class="bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-lg">
+            Tải ma trận
+        </button>
+    </div>
+    <div id="matrix-container">
+        <p class="text-gray-500 italic">Nhấn "Tải ma trận" để xem xác suất chuyển đổi</p>
+    </div>
+</div>
+
+{% include 'partials/custom-text-section.html' %}
+{% include 'partials/interactive-section.html' %}
+{% include 'partials/comparison-section.html' %}

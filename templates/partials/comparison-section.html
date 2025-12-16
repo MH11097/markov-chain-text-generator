@@ -1,0 +1,66 @@
+<!-- Algorithm Comparison Section -->
+<div class="bg-white rounded-lg shadow-md p-6 mt-6">
+    <button id="toggle-comparison" class="w-full flex justify-between items-center text-left">
+        <h2 class="text-xl font-semibold">📊 So sánh: Markov Chain vs LLM</h2>
+        <span class="text-gray-400 text-2xl" id="comparison-toggle-icon">▼</span>
+    </button>
+
+    <div id="comparison-content" class="hidden mt-4">
+        <!-- Comparison Cards -->
+        <div class="grid md:grid-cols-2 gap-4 mb-6">
+            <div class="p-4 bg-blue-50 rounded-lg border border-blue-200">
+                <h3 class="font-bold text-blue-800 mb-2">🔗 Markov Chain</h3>
+                <ul class="text-sm text-blue-700 space-y-1">
+                    <li>• Chỉ nhìn <strong>N từ</strong> trước (N = 1-4)</li>
+                    <li>• Không hiểu ngữ nghĩa</li>
+                    <li>• Không có "bộ nhớ" dài hạn</li>
+                    <li>• Hoàn toàn dựa trên thống kê</li>
+                    <li>• ⚡ Nhanh, đơn giản, dễ hiểu</li>
+                </ul>
+            </div>
+            <div class="p-4 bg-purple-50 rounded-lg border border-purple-200">
+                <h3 class="font-bold text-purple-800 mb-2">🤖 Large Language Model (LLM)</h3>
+                <ul class="text-sm text-purple-700 space-y-1">
+                    <li>• Context window <strong>4K-128K tokens</strong></li>
+                    <li>• Hiểu ngữ nghĩa (embeddings)</li>
+                    <li>• Attention mechanism - nhìn toàn bộ</li>
+                    <li>• Billions parameters, patterns phức tạp</li>
+                    <li>• 🐢 Chậm hơn, phức tạp hơn</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="overflow-x-auto mb-6">
+            <table class="w-full text-sm border-collapse">
+                <thead>
+                    <tr class="bg-gray-100">
+                        <th class="p-2 text-left border">Khía cạnh</th>
+                        <th class="p-2 text-center border">Markov Chain</th>
+                        <th class="p-2 text-center border">LLM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="p-2 border">Context</td><td class="p-2 border text-center">1-4 từ</td><td class="p-2 border text-center">4K-128K tokens</td></tr>
+                    <tr><td class="p-2 border">Ngữ nghĩa</td><td class="p-2 border text-center">❌ Không</td><td class="p-2 border text-center">✅ Embeddings</td></tr>
+                    <tr><td class="p-2 border">Training data</td><td class="p-2 border text-center">KBs-MBs</td><td class="p-2 border text-center">TBs</td></tr>
+                    <tr><td class="p-2 border">Training time</td><td class="p-2 border text-center">Giây</td><td class="p-2 border text-center">Tuần/Tháng</td></tr>
+                    <tr><td class="p-2 border">Sáng tạo</td><td class="p-2 border text-center">Random từ distribution</td><td class="p-2 border text-center">Learned patterns</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Stochastic Parrot -->
+        <div class="p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+            <h3 class="font-bold text-yellow-800 mb-2">💡 "Stochastic Parrot" là gì?</h3>
+            <p class="text-sm text-yellow-700 mb-2">
+                Thuật ngữ từ paper <em>"On the Dangers of Stochastic Parrots"</em> (Bender et al., 2021)
+                - chỉ việc <strong>lặp lại patterns mà không thực sự hiểu ý nghĩa</strong>.
+            </p>
+            <p class="text-sm text-yellow-700">
+                <strong>Markov Chain thực sự là "stochastic parrot"</strong> - chỉ biết từ nào hay đi sau từ nào.
+                LLM phức tạp hơn nhiều nhưng vẫn có những hạn chế tương tự ở mức độ nhất định.
+            </p>
+        </div>
+    </div>
+</div>

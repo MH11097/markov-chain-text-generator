@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markov Chain Text Generator - Tiếng Việt</title>
+    <meta name="description" content="Demo sinh văn bản tự động tiếng Việt bằng Markov Chain - Mục đích giáo dục">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body class="bg-gradient-to-br from-slate-100 to-blue-50 min-h-screen">
+    <div class="container mx-auto px-4 py-6 max-w-6xl">
+        <!-- Header -->
+        <header class="text-center mb-6">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">
+                🔗 Markov Chain Text Generator
+            </h1>
+            <p class="text-gray-600">
+                Demo sinh văn bản tự động tiếng Việt - Mục đích giáo dục
+            </p>
+        </header>
+
+        <!-- Split View Layout -->
+        <div class="split-layout">
+            <!-- TOP: Input Section -->
+            {% include 'partials/split-input-section.html' %}
+
+            <!-- MAIN: Split Controls + Visualization -->
+            <div class="split-main">
+                <!-- LEFT: Controls Panel -->
+                {% include 'partials/split-controls.html' %}
+
+                <!-- RIGHT: Visualization Panel -->
+                {% include 'partials/split-visualization.html' %}
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm mt-8">
+            <p>Demo for educational purposes |
+                <a href="/docs/how-markov-works.md" class="text-blue-600 hover:underline">📖 Tài liệu</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="/static/js/visualization-engine.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!-- Input Section: Dataset selector + Custom text/File upload + Preview -->
+<section class="input-section bg-white rounded-lg shadow-md p-4 mb-4">
+    <div class="input-grid">
+        <!-- Left: Source Selection -->
+        <div class="input-source">
+            <div class="source-tabs flex gap-2 mb-3 flex-wrap">
+                <button id="source-dataset-btn"
+                    class="source-tab active px-4 py-2 rounded-lg bg-blue-600 text-white font-medium">
+                    Dataset
+                </button>
+                <button id="source-custom-btn"
+                    class="source-tab px-4 py-2 rounded-lg bg-gray-200 text-gray-700 font-medium hover:bg-gray-300">
+                    Custom Text
+                </button>
+                <button id="source-upload-btn"
+                    class="source-tab px-4 py-2 rounded-lg bg-gray-200 text-gray-700 font-medium hover:bg-gray-300">
+                    Upload File
+                </button>
+            </div>
+
+            <!-- Dataset Selector -->
+            <div id="dataset-source" class="source-content">
+                <select id="dataset-select" class="w-full p-3 border border-gray-300 rounded-lg text-lg">
+                    <optgroup label="Văn học kinh điển">
+                        <option value="truyen_kieu">Truyện Kiều - Nguyễn Du</option>
+                        <option value="so_do">Số Đỏ - Vũ Trọng Phụng</option>
+                    </optgroup>
+                    <optgroup label="Lời bài hát Việt">
+                        <option value="lyrics_nhac_tre">V-Pop Hits</option>
+                        <option value="lyrics_tru_tinh">Ballad Trữ tình</option>
+                        <option value="lyrics_rap_viet">Rap Việt Underground</option>
+                    </optgroup>
+                    <optgroup label="Báo chí">
+                        <option value="news_general">Thời sự tổng hợp</option>
+                        <option value="news_society">Đời sống xã hội</option>
+                        <option value="news_economy">Kinh tế & Tài chính</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <!-- Custom Text Input -->
+            <div id="custom-source" class="source-content hidden">
+                <textarea id="custom-text-area" class="w-full p-3 border border-gray-300 rounded-lg resize-none"
+                    rows="3" placeholder="Dán văn bản tiếng Việt vào đây (tối thiểu 200 ký tự)..."></textarea>
+                <div class="text-sm text-gray-500 mt-1">
+                    Ký tự: <span id="char-count">0</span>/200+
+                </div>
+            </div>
+
+            <!-- File Upload -->
+            <div id="upload-source" class="source-content hidden">
+                <div class="upload-zone border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-blue-400 hover:bg-blue-50 transition-all cursor-pointer"
+                    id="upload-zone">
+                    <input type="file" id="file-input" accept=".txt" class="hidden">
+                    <div class="upload-icon text-4xl mb-2">📄</div>
+                    <p class="text-gray-600 mb-1">Kéo thả file .txt vào đây</p>
+                    <p class="text-gray-400 text-sm">hoặc click để chọn file (tối đa 5MB)</p>
+                </div>
+                <div id="upload-info" class="hidden mt-2 p-3 bg-green-50 rounded-lg border border-green-200">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <span class="font-medium text-green-800" id="upload-filename">filename.txt</span>
+                            <span class="text-sm text-green-600 ml-2" id="upload-size">0 KB</span>
+                        </div>
+                        <button id="remove-file-btn" class="text-red-500 hover:text-red-700 text-sm">✕ Xóa</button>
+                    </div>
+                    <div class="text-sm text-green-600 mt-1">
+                        <span id="upload-word-count">0</span> từ
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Preview -->
+        <div class="input-preview">
+            <label class="block text-sm font-medium text-gray-600 mb-2">Preview (50 từ đầu)</label>
+            <div id="text-preview"
+                class="p-3 bg-gray-50 rounded-lg border border-gray-200 text-gray-700 text-sm min-h-[80px] max-h-[120px] overflow-y-auto">
+                <span class="text-gray-400 italic">Chọn dataset hoặc nhập text để xem preview...</span>
+            </div>
+        </div>
+    </div>
+</section>

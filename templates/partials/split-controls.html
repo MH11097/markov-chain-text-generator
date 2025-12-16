@@ -1,0 +1,73 @@
+<!-- Left Panel: Controls -->
+<aside class="controls-panel bg-white rounded-lg shadow-md p-5">
+    <h3 class="text-lg font-semibold text-gray-800 mb-4">⚙️ Cấu hình</h3>
+
+    <!-- Order Slider -->
+    <div class="control-group mb-5">
+        <label class="block text-sm font-medium text-gray-700 mb-2">
+            Order: <span id="viz-order-value" class="font-bold text-blue-600">2</span>
+        </label>
+        <input type="range" id="viz-order-slider" min="1" max="4" value="2" class="w-full">
+        <div class="flex justify-between text-xs text-gray-500 mt-1">
+            <span>1 (ngẫu nhiên)</span>
+            <span>4 (mạch lạc)</span>
+        </div>
+    </div>
+
+    <!-- Mode Selection -->
+    <div class="control-group mb-5">
+        <label class="block text-sm font-medium text-gray-700 mb-2">🎮 Chế độ</label>
+        <div class="mode-options space-y-2">
+            <label
+                class="mode-option flex items-center p-3 border-2 rounded-lg cursor-pointer transition-all hover:border-blue-300"
+                data-mode="auto">
+                <input type="radio" name="viz-mode" value="auto" checked class="mr-3">
+                <div>
+                    <div class="font-medium">⚡ Tự động</div>
+                    <div class="text-xs text-gray-500">Xem animation từng bước</div>
+                </div>
+            </label>
+            <label
+                class="mode-option flex items-center p-3 border-2 rounded-lg cursor-pointer transition-all hover:border-blue-300"
+                data-mode="interactive">
+                <input type="radio" name="viz-mode" value="interactive" class="mr-3">
+                <div>
+                    <div class="font-medium">🖱️ Tương tác</div>
+                    <div class="text-xs text-gray-500">Tự chọn từ tiếp theo</div>
+                </div>
+            </label>
+        </div>
+    </div>
+
+    <!-- Word Count (only for auto mode) -->
+    <div id="word-count-control" class="control-group mb-5">
+        <label class="block text-sm font-medium text-gray-700 mb-2">
+            Số từ: <span id="viz-word-count-value" class="font-bold text-blue-600">50</span>
+        </label>
+        <input type="range" id="viz-word-count-slider" min="10" max="100" value="50" class="w-full">
+    </div>
+
+    <!-- Animation Speed (only for auto mode) -->
+    <div id="speed-control" class="control-group mb-5">
+        <label class="block text-sm font-medium text-gray-700 mb-2">
+            Tốc độ: <span id="viz-speed-value" class="font-bold text-blue-600">Bình thường</span>
+        </label>
+        <input type="range" id="viz-speed-slider" min="1" max="3" value="2" class="w-full">
+        <div class="flex justify-between text-xs text-gray-500 mt-1">
+            <span>Chậm</span>
+            <span>Nhanh</span>
+        </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons space-y-2">
+        <button id="viz-start-btn"
+            class="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold py-3 px-4 rounded-lg transition-all transform hover:scale-[1.02] shadow-lg">
+            ▶️ Bắt đầu
+        </button>
+        <button id="viz-reset-btn"
+            class="w-full bg-gray-500 hover:bg-gray-600 text-white font-medium py-2 px-4 rounded-lg transition-all hidden">
+            🔄 Làm lại
+        </button>
+    </div>
+</aside>

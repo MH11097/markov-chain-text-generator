@@ -1,0 +1,12 @@
+# Core
+flask>=3.0.0
+markovify>=0.9.4
+
+# Vietnamese NLP
+underthesea>=6.8.0
+
+# Production server
+gunicorn>=21.0.0
+
+# Development
+pytest>=7.4.0

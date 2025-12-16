@@ -1,0 +1,49 @@
+<!-- Custom Text Input -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+    <h2 class="text-xl font-semibold mb-4">📝 Văn bản tùy chỉnh</h2>
+    <p class="text-gray-600 mb-4 text-sm">
+        Dán văn bản tiếng Việt của bạn để train model riêng.
+    </p>
+
+    <div class="mb-4">
+        <textarea id="custom-text-input"
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            rows="5"
+            placeholder="Dán văn bản tiếng Việt vào đây (tối thiểu 200 ký tự)..."></textarea>
+        <div class="flex justify-between text-sm text-gray-500 mt-1">
+            <span>Ký tự: <span id="custom-char-count">0</span>/200+</span>
+            <span>Tối đa 50KB</span>
+        </div>
+    </div>
+
+    <div class="flex gap-3 mb-4">
+        <button id="train-custom-btn" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg">
+            🎓 Train Model
+        </button>
+        <button id="clear-custom-btn" class="bg-gray-500 hover:bg-gray-600 text-white py-2 px-4 rounded-lg" disabled>
+            🗑️ Xóa
+        </button>
+    </div>
+
+    <!-- Custom Model Stats (hidden until trained) -->
+    <div id="custom-model-stats" class="hidden">
+        <div class="p-3 bg-green-50 rounded-lg border border-green-200 mb-4">
+            <div class="text-sm text-green-800">
+                <span class="font-medium">✅ Model trained!</span>
+                <span id="custom-stats-text"></span>
+            </div>
+        </div>
+        <div class="flex gap-3">
+            <button id="generate-custom-btn" class="flex-1 bg-purple-600 hover:bg-purple-700 text-white py-2 px-4 rounded-lg">
+                🎲 Sinh văn bản
+            </button>
+            <button id="interactive-custom-btn" class="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white py-2 px-4 rounded-lg">
+                🎮 Interactive
+            </button>
+        </div>
+        <div id="custom-generated-text" class="mt-4 hidden">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Văn bản sinh ra:</label>
+            <div class="p-3 bg-gray-50 rounded-lg border"></div>
+        </div>
+    </div>
+</div>

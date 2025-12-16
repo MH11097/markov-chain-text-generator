@@ -1,0 +1,52 @@
+<!-- Interactive Mode -->
+<div class="bg-white rounded-lg shadow-md p-6">
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-xl font-semibold">🎮 Chế độ Tương tác</h2>
+        <button id="start-interactive-btn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg">
+            🚀 Bắt đầu
+        </button>
+    </div>
+    <p class="text-gray-600 mb-4 text-sm">
+        Tự tay chọn từng từ tiếp theo! Xem xác suất và quyết định hướng đi của văn bản.
+    </p>
+
+    <!-- Interactive Session UI (hidden by default) -->
+    <div id="interactive-session" class="hidden">
+        <!-- Current Text Display -->
+        <div class="mb-4">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Văn bản hiện tại:</label>
+            <div id="interactive-text" class="p-4 bg-gray-50 rounded-lg border-2 border-dashed border-gray-300 min-h-[60px] text-lg">
+                <span class="text-gray-400">Đang tải...</span>
+            </div>
+            <div class="flex justify-between text-sm text-gray-500 mt-1">
+                <span>Số từ: <span id="interactive-word-count">0</span></span>
+                <span id="interactive-status"></span>
+            </div>
+        </div>
+
+        <!-- Candidates Selection -->
+        <div class="mb-4">
+            <label class="block text-sm font-medium text-gray-700 mb-2">Chọn từ tiếp theo:</label>
+            <div id="interactive-candidates" class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                <!-- Candidate buttons will be inserted here -->
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex gap-3">
+            <button id="reset-interactive-btn" class="flex-1 bg-gray-500 hover:bg-gray-600 text-white py-2 px-4 rounded-lg">
+                🔄 Làm lại
+            </button>
+            <button id="finish-interactive-btn" class="flex-1 bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg">
+                ✅ Hoàn thành
+            </button>
+        </div>
+    </div>
+
+    <!-- Placeholder when not started -->
+    <div id="interactive-placeholder">
+        <p class="text-gray-500 italic text-center py-8">
+            Nhấn "Bắt đầu" để thử chế độ tương tác
+        </p>
+    </div>
+</div>
